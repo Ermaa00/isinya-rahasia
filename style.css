@@ -1,0 +1,338 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* ===== BASIC ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #061426, #102D50, #071B35);
+    color: #F0F6FF;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    letter-spacing: 0.3px;
+}
+
+.screen {
+    display: none;
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 20px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(135deg, #061426, #102D50, #071B35);
+}
+
+.screen.active {
+    display: flex;
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h1, h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+h1 {
+    color: #D6E8FF;
+    font-size: clamp(42px, 7vw, 65px);
+    margin: 18px 0;
+}
+
+h2 {
+    color: #A9C9EF;
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+p {
+    color: #E4EEFA;
+    line-height: 1.8;
+}
+
+.small-text {
+    font-family: 'Montserrat', sans-serif;
+    letter-spacing: 4px;
+    color: #A9C9EF;
+    font-size: 10px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+/* ===== CONTENT CARDS ===== */
+
+.lock-card,
+.birthday-content,
+.bouquet-content,
+.letters-content,
+.gift-content {
+    width: 100%;
+    max-width: 620px;
+    padding: 40px 28px;
+    border: 1px solid #547BA8;
+    border-radius: 22px;
+    background: rgba(12, 35, 63, 0.94);
+    box-shadow: 0 0 40px rgba(100, 170, 240, 0.15);
+}
+
+/* ===== PASSWORD ===== */
+
+.lock-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.pin-display {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 25px;
+    letter-spacing: 8px;
+    margin: 25px;
+    color: #C6DFFF;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(3, 65px);
+    justify-content: center;
+    gap: 12px;
+    margin: 25px auto;
+}
+
+.keypad button {
+    width: 65px;
+    height: 60px;
+    border: 1px solid #789DC5;
+    border-radius: 50%;
+    background: #183D66;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.keypad button:hover {
+    background: #386A9E;
+    transform: scale(1.08);
+}
+
+.hint {
+    font-size: 12px;
+    color: #A9C9EF;
+}
+
+/* ===== BIRTHDAY ===== */
+
+.cake {
+    font-size: 90px;
+    margin: 20px;
+    animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.birthday-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    margin: 25px auto;
+    max-width: 420px;
+}
+
+/* ===== BUTTON ===== */
+
+.main-button {
+    border: none;
+    border-radius: 30px;
+    background: #A9C9EF;
+    color: #071B35;
+    padding: 14px 27px;
+    margin-top: 25px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    transform: scale(1.06);
+    background: #E0EEFF;
+}
+
+/* ===== FLOWERS ===== */
+
+.flowers {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 35px 0;
+}
+
+.flowers button {
+    border: none;
+    background: transparent;
+    font-size: 55px;
+    cursor: pointer;
+    transition: 0.3s;
+    filter: drop-shadow(0 0 8px rgba(160, 200, 255, 0.3));
+}
+
+.flowers button:hover {
+    transform: translateY(-12px) rotate(-10deg);
+}
+
+#flower-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    color: #C6DFFF;
+    min-height: 55px;
+    margin: 20px 0;
+}
+
+/* ===== ENVELOPE ===== */
+
+.letter-envelope {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 35px auto;
+    padding: 25px;
+    width: 200px;
+    height: 140px;
+    border: 1px solid #A9C9EF;
+    border-radius: 12px;
+    background: #173F69;
+    color: white;
+    font-size: 48px;
+    cursor: pointer;
+    transition: 0.4s;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.letter-envelope span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    margin-top: 10px;
+}
+
+.letter-envelope:hover {
+    transform: scale(1.07) rotate(-3deg);
+}
+
+/* ===== LOVE LETTER ===== */
+
+.letter-paper {
+    background: #F5F0E6;
+    color: #26384B;
+    padding: 35px 30px;
+    margin: 25px auto;
+    border-radius: 5px;
+    text-align: left;
+    max-width: 540px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    line-height: 1.85;
+    border: 1px solid #D5C9B5;
+}
+
+.letter-paper h2 {
+    color: #173F69;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 40px;
+    margin-bottom: 25px;
+}
+
+.letter-paper p {
+    color: #34465B;
+    margin-bottom: 19px;
+}
+
+.letter-signature {
+    text-align: right;
+    color: #315F8D;
+    font-style: italic;
+    font-size: 29px;
+    margin-top: 30px;
+}
+
+/* ===== GIFT ===== */
+
+.gift-box {
+    border: none;
+    background: transparent;
+    font-size: 110px;
+    cursor: pointer;
+    transition: 0.4s;
+    filter: drop-shadow(0 0 15px rgba(169, 199, 232, 0.25));
+}
+
+.gift-box:hover {
+    transform: scale(1.15) rotate(8deg);
+}
+
+#gift-message {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    color: #C6DFFF;
+}
+
+/* ===== HIDDEN ===== */
+
+.hidden {
+    display: none !important;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 480px) {
+    .lock-card,
+    .birthday-content,
+    .bouquet-content,
+    .letters-content,
+    .gift-content {
+        padding: 28px 18px;
+    }
+
+    .flowers button {
+        font-size: 42px;
+    }
+
+    .letter-paper {
+        padding: 23px 18px;
+        font-size: 19px;
+    }
+
+    .letter-paper h2 {
+        font-size: 34px;
+    }
+}

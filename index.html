@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Nael 💙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. PASSWORD -->
+<section id="lock-screen" class="screen active">
+    <div class="lock-card">
+        <div class="lock-icon">🔒</div>
+        <p class="small-text">A LITTLE SURPRISE FOR YOU</p>
+        <h1>something special</h1>
+        <p>enter your secret code to continue </p>
+        <div id="pin-display" class="pin-display">○ ○ ○ ○</div>
+
+        <div class="keypad">
+            <button onclick="addPin('1')">1</button>
+            <button onclick="addPin('2')">2</button>
+            <button onclick="addPin('3')">3</button>
+            <button onclick="addPin('4')">4</button>
+            <button onclick="addPin('5')">5</button>
+            <button onclick="addPin('6')">6</button>
+            <button onclick="addPin('7')">7</button>
+            <button onclick="addPin('8')">8</button>
+            <button onclick="addPin('9')">9</button>
+            <button onclick="clearPin()">⌫</button>
+            <button onclick="addPin('0')">0</button>
+            <button onclick="checkPin()">♡</button>
+        </div>
+        <p id="pin-message"></p>
+        <p class="hint">isinya rahasia boss...</p>
+    </div>
+</section>
+
+<!-- 2. BIRTHDAY -->
+<section id="birthday-screen" class="screen">
+    <div class="birthday-content">
+        <p class="small-text">TODAY IS ALL ABOUT YOU</p>
+        <div class="cake">🎂</div>
+        <h1>Happy Birthday!</h1>
+        <h2>Nael!!</h2>
+        <p class="birthday-message">
+            Another year, another reason to celebrate you.
+            Semoga selalu bahagia, birthday boy!
+        </p>
+        <button class="main-button" onclick="showBouquet()">
+            Open Your Surprise 💐
+        </button>
+    </div>
+</section>
+
+<!-- 3. FLOWERS -->
+<section id="bouquet-screen" class="screen">
+    <div class="bouquet-content">
+        <p class="small-text">A LITTLE GIFT FOR YOU</p>
+        <h1>A Little Bouquet</h1>
+        <p>Choose your favorite flower!</p>
+
+        <div class="flowers">
+            <button onclick="showMessage('You deserve all the happiness!🌷')">🌷</button>
+            <button onclick="showMessage('Keep smiling, Nael! 🌸')">🌸</button>
+            <button onclick="showMessage('Stay awesome, birthday boy! 🌹')">🌹</button>
+            <button onclick="showMessage('May all your dreams come true! 🌻')">🌻</button>
+            <button onclick="showMessage('Sending you lots of happiness! 💐')">💐</button>
+        </div>
+
+        <p id="flower-message">Choose a flower </p>
+
+        <button class="main-button" onclick="showLetters()">
+            Read My Letter 💌
+        </button>
+    </div>
+</section>
+
+<!-- 4. LETTER -->
+<section id="letters-screen" class="screen">
+    <div class="letters-content">
+        <p class="small-text">WORDS FROM ER TO NAEL</p>
+        <h1>A Letter For You</h1>
+        <p>One letter, many things I want to say.</p>
+
+        <button id="letter-envelope" class="letter-envelope"
+            onclick="openLetter()">
+            💌
+            <span>Open My Letter</span>
+        </button>
+
+        <div id="letter-paper" class="letter-paper hidden">
+
+            <p>HEYYY NAELLL!! HAPPY BIRTHDAYYY!!</p>
+
+            <p>
+                akhirnya seumuran kita mpruyyy, cieee.
+                welcome to another chapter of your life!
+                semoga makin dewasa, makin bijak, makin sukses,
+                dan makin gak nyebelin wkakaka, just kidding yak.
+            </p>
+
+            <p>
+                anyway, i hope this new age brings you countless
+                reasons to smile, happiness that stays a little
+                longer, and good things you never thought you
+                could have. semoga apa pun yang lagi kamu
+                usahakan sekarang bisa menemukan jalannya,
+                semua urusanmu dilancarkan, selalu diberi
+                kesehatan, dan semoga kamu gak pernah
+                kehabisan alasan buat bahagia yakk.
+            </p>
+
+            <p>
+                oh iya, gw gak lupa hari ini kamu ulang tahun
+                loh yaa. sengaja gw ngucapinnya late game biar
+                beda dari yang lain (kelazz). jadi penutup
+                ulang tahun kamu gweh, well well well.
+            </p>
+
+            <p>
+                hari ini kamu udah dirayakan belum?
+                kayaknya udah kan yakk? kalau belum gw
+                nyanyiin dari sini deh 😹 jangan sedih yakk
+                kalau kamu ultahh perhatiannya terbagi gituu.
+                you deserve to have a day that feels special,
+                a day where you know that your existence
+                means something to the people around you.
+            </p>
+
+            <p>
+                be happy, nael. jangan terlalu keras sama diri
+                sendiri, jangan lupa istirahat, dan kalau lagi
+                capek jangan lupa kalau kamu juga perlu bahagia.
+            </p>
+
+            <p>
+                enjoy your day, birthday boy!!
+                jangan sombong mentang mentang sekarang
+                dah seumuran wkaakkaka.
+            </p>
+
+            <p>
+                once again, happy birthday, naell!
+                may God bless you always and in everything
+                you do. take care of yourself, okay?
+            </p>
+
+            <p>
+                anyway marry christmass nael ^^
+                may this christmas bring you peace, warmth,
+                and endless happiness. God bless you and
+                your family always!
+            </p>
+
+            <p class="letter-signature">
+                with love, er
+            </p>
+        </div>
+
+        <button class="main-button" onclick="showGift()">
+            Open Your Final Gift 🎁
+        </button>
+    </div>
+</section>
+
+<!-- 5. GIFT -->
+<section id="gift-screen" class="screen">
+    <div class="gift-content">
+        <p class="small-text">ONE LAST SURPRISE</p>
+        <h1>For You, Nael!</h1>
+
+        <button id="gift-box" class="gift-box"
+            onclick="openGift()">🎁</button>
+
+        <p id="gift-message">Tap the gift to open it!</p>
+
+        <button class="main-button"
+            onclick="showScreen('birthday-screen')">
+            Start Again 
+        </button>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
